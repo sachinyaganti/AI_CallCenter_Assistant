@@ -38,9 +38,7 @@ The system leverages **Groq's Llama 3.3 70B model** for high-speed AI inference,
 
 > 
 
-```
 *https://aicallcenterassistant-zau4qusjlykvqgmsh7jxr5.streamlit.app/*
-```
 
 ---
 
