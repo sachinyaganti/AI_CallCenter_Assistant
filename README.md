@@ -6,7 +6,6 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-red?logo=streamlit)
 ![Groq](https://img.shields.io/badge/Groq-LLM-black)
 ![AI](https://img.shields.io/badge/AI-Powered-success)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ### 🚀 AI-Powered Customer Call Summarization & Next Best Action Recommendation
 
@@ -40,9 +39,8 @@ The system leverages **Groq's Llama 3.3 70B model** for high-speed AI inference,
 > 
 
 ```
-```
-
 *https://aicallcenterassistant-zau4qusjlykvqgmsh7jxr5.streamlit.app/*
+```
 
 ---
 
@@ -50,19 +48,13 @@ The system leverages **Groq's Llama 3.3 70B model** for high-speed AI inference,
 
 ## Home Page
 
-![Home](assets/home.png)
+<img width="1918" height="910" alt="image" src="https://github.com/user-attachments/assets/b4fc4003-208b-4fb1-b905-5f2c3fdc9459" />
 
 ---
 
 ## AI Analysis
 
-![Analysis](assets/analysis.png)
-
----
-
-## Entity Extraction
-
-![Entities](assets/entities.png)
+<img width="1917" height="760" alt="image" src="https://github.com/user-attachments/assets/0ba4a7e6-a75d-4683-98f4-416554473e9a" />
 
 ---
 
@@ -222,7 +214,6 @@ AI_CallCenter_Assistant/
 ## AI
 
 - Groq API
-- Llama 3.3 70B
 
 ## NLP
 
@@ -372,8 +363,8 @@ Download Report
 | Key Issues | ✅ |
 | Action Items | ✅ |
 | Next Best Action | ✅ |
-| RAG | ✅ |
-| PDF Reports | ✅ |
+| RAG | 🚧.. |
+| PDF Reports | 🚧.. |
 
 ---
 
@@ -394,11 +385,6 @@ www.linkedin.com/in/yaganti-deepak-sachin-sai-chowdary-a374482a5
 
 ---
 
-# 📜 License
-
-This project is licensed under the MIT License.
-
----
 
 # ⭐ Support
 
@@ -414,6 +400,6 @@ If you found this project useful,
 
 <div align="center">
 
-Made with ❤️ using Python, Streamlit and Groq AI
+Made using Python, Streamlit and Groq AI
 
 </div>
