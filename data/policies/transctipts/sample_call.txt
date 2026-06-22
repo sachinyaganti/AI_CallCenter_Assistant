@@ -1,0 +1,17 @@
+Agent: Hello, thank you for calling ABC Electronics.
+
+Customer: Hi.
+
+I ordered a laptop 10 days ago.
+
+It has still not arrived.
+
+Agent: Let me check your order.
+
+The shipment was delayed because of bad weather.
+
+Customer: If it doesn't arrive tomorrow, I want a refund.
+
+Agent: Certainly.
+
+If the delivery fails tomorrow, we'll process your refund.
